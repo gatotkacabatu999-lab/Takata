@@ -1,0 +1,71 @@
+name: 🐛 Bug Report
+description: Laporkan sesuatu yang tidak berfungsi
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih kerana melaporkan bug. Sila isi maklumat di bawah.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Penerangan Bug
+      description: Apakah yang berlaku? Jelaskan dengan terperinci.
+      placeholder: "Contoh: Butang Save tidak berfungsi dalam RowInfoModal..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah Untuk Reproduce
+      description: Bagaimana nak reproduce bug ini?
+      placeholder: |
+        1. Buka route '...'
+        2. Klik pada marker '...'
+        3. Tekan butang '...'
+        4. Nampak error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Apa yang Dijangka Berlaku
+      placeholder: "Sepatutnya data tersimpan dan modal tertutup..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Apa yang Sebenarnya Berlaku
+      placeholder: "Modal terus loading dan data hilang..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Android (phone)
+        - iOS (iPhone / iPad)
+        - Desktop (Windows)
+        - Desktop (Mac)
+        - Lain-lain
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / App
+      placeholder: "Chrome 125, Safari 17, dll."
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshot / Video
+      description: Drag & drop gambar atau video di sini jika ada.

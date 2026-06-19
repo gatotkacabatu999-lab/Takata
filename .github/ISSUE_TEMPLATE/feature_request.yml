@@ -1,0 +1,47 @@
+name: ✨ Feature Request
+description: Cadangkan feature atau penambahbaikan baru
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ada idea baru? Cerita sikit! 🙌
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Masalah / Keperluan
+      description: Apa masalah yang nak diselesaikan? Atau keperluan apa yang ada?
+      placeholder: "Saya selalu kena... / Susah nak... / Kalau ada... memang senang..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Cadangan Penyelesaian
+      description: Bagaimana nak selesaikannya? Apa yang anda bayangkan?
+      placeholder: "Boleh tambah butang... / Kalau ada feature... / Macam dalam Google Maps..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bahagian App
+      options:
+        - Route / Map
+        - Calendar
+        - RowInfoModal
+        - Settings
+        - Rooster
+        - PlanoVM
+        - Lain-lain
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Maklumat Tambahan
+      description: Screenshot, contoh, atau apa-apa rujukan yang membantu.
